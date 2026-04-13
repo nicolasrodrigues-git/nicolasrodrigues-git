@@ -4,7 +4,7 @@
 ◈ NICOLAS RODRIGUES
 ```
 
-### Data Analytics · São Paulo, Brasil
+### Data Analyst | SQL • Python • Marketing Analytics
 
 *Tecnólogo em Análise e Desenvolvimento de Sistemas · Anhanguera*
 *Introdução à Ciência de Dados · FGV (em andamento)*
