@@ -10,9 +10,9 @@
 *Introdução à Ciência de Dados · FGV (em andamento)*
 
 ---
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profissional-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-rodrigues-dev)
 
-[![LinkedIn] www.linkedin.com/in/nicolas-rodrigues-dev 
-[![Portfolio](https://img.shields.io/badge/Dashboard_ao_vivo-FF4B4B?style=flat\&logo=streamlit\&logoColor=white)](https://marketing-analytics-dashboard-anvjbu5e9cfuqppdapw5zy.streamlit.app/)
+[![Portfolio](https://img.shields.io/badge/Live_Dashboard-Marketing_Analytics-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://marketing-analytics-dashboard-anvjbu5e9cfuqppdapw5zy.streamlit.app/)
 
 </div>
 
